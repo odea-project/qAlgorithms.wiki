@@ -5,7 +5,7 @@ This is a collection of more in-depth answers to questions we have received thro
 # Should I use centroided or profile data?
 The short answer is: Always use profile.
 
-qAlgorithm uses the centroid shape for binning, and that information is (obviously) lost during centroiding. While we offer the option of working with centroided data and a static ppm error, this is not recommended and will lead to less accurate results than using profile data. The results are still "good enough" for use, but if you have the option of generating and processing profile data, use it.
+qAlgorithms uses the centroid shape for binning, and that information is (obviously) lost during centroiding. While we offer the option of working with centroided data and a static ppm error, this is not recommended and will lead to less accurate results than using profile data. The results are still "good enough" for use, but if you have the option of generating and processing profile data, use it.
 
 # How should I decide which ppm to use when reading in centroided data?
 You should work with profile data. 
