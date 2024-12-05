@@ -1,3 +1,6 @@
+# Tutorial: Running qAlgorithms from the Terminal (With Pictures)
+[A short guide aimed at users who have never used a terminal-based program before](https://github.com/odea-project/qAlgorithms/wiki/Tutorial-for-Novice-Users)
+
 # Using qAlgorithms
 [Short explanations regarding practical concerns when working with qAlgorithms](https://github.com/odea-project/qAlgorithms/wiki/Questions-regarding-the-use-of-qAlgorithms)
 
