@@ -6,3 +6,8 @@
 
 # Documentation
 Currently, our documentation exists as comments in the source code, in a reasonable amount of cases. 
+
+# Mathematical reasoning behind algorithm functionality
+This section covers the workings of our algorithms that are not covered by the existing publications.
+
+[Reasoning behind the new critical value used to discern the maximum order space during binning](https://github.com/GeRe87/OS_critVal)
