@@ -7,6 +7,8 @@
 # Documentation
 Currently, our documentation exists as comments in the source code, in a reasonable amount of cases. 
 
+[Explanation of the column names found in the qAlgorithms output files](https://github.com/odea-project/qAlgorithms/wiki/Result-File-Guide)
+
 # Mathematical reasoning behind algorithm functionality
 This section covers the workings of our algorithms that are not covered by the existing publications.
 
