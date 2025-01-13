@@ -15,4 +15,3 @@ This section covers the workings of our algorithms that are not covered by the e
 [Reasoning behind the new critical value used to discern the maximum order space during binning](https://github.com/GeRe87/OS_critVal)
 
 ----
-Contents of the qAlgorithms wiki are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
