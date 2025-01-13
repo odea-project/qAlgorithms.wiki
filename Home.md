@@ -13,3 +13,6 @@ Currently, our documentation exists as comments in the source code, in a reasona
 This section covers the workings of our algorithms that are not covered by the existing publications.
 
 [Reasoning behind the new critical value used to discern the maximum order space during binning](https://github.com/GeRe87/OS_critVal)
+
+----
+Contents of the qAlgorithms wiki are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
