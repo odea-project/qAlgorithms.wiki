@@ -1,5 +1,7 @@
 This Page lists every property of an entry in our result files with a description of what it represents, how it was calculated and how you should interpret it. (WIP)
 
+**All masses are in Dalton, and all retention times are in seconds! The intensity is in the unit supplied by the mass spectrometer. Scores do not have a unit.**
+
 For the file "example.mzML":
 
 First, the polarity is checked. The polarity is added as "positive" or "negative" to the output file name. If polarity switching is used, two result files are generated.
