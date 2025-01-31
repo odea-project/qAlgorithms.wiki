@@ -44,3 +44,5 @@ You can also use the `*` character as a wildcard when selecting the input path. 
 `./qAlgorithms.exe -i ./your_data/*_std* -o . -pf`
  
 Wildcards obviously only work for selecting the input files, since multiple output locations are not supported by qAlgorithms.
+
+---
