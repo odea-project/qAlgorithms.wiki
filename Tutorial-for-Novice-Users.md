@@ -39,5 +39,8 @@ If the program runs successfully, a log message will be printed to the terminal.
 
 ![output_dir](https://github.com/user-attachments/assets/a66b3ef4-d8ee-4e0d-8be5-5864474a7b33)
 
+You can also use the `*` character as a wildcard when selecting the input path. Assuming you have a directory which contains samples, blanks and standard mixtures, but you only want to process the standards for now, you can write: 
 
+`./qAlgorithms.exe -i ./your_data/*_std* -o . -pf`
  
+Wildcards obviously only work for selecting the input files, since multiple output locations are not supported by qAlgorithms.
