@@ -14,4 +14,6 @@ This section covers the workings of our algorithms that are not covered by the e
 
 [Reasoning behind the new critical value used to discern the maximum order space during binning](https://github.com/GeRe87/OS_critVal)
 
+[Explanation of how the mathematical moments of a peak can be determined for the qAlgorithms peak model](https://github.com/odea-project/qAlgorithms/wiki/Expected-Value-of-a-Piecewise-Peak)
+
 ----
