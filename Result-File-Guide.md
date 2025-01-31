@@ -44,3 +44,5 @@ Every feature is a regression over a bin.
 - `dqsCen`: Weighed mean by intensity of all values for dqsCen within the regression window.
 - `dqsBin`: Weighed mean by intensity of all values for dqsBin within the regression window.
 - `dqsPeak`: Data quality score of the Feature. Calculated as the error function of `areaUncertainty` divided by `area`.
+
+---
