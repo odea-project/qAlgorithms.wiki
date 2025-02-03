@@ -4,6 +4,29 @@ This page serves to define all non-standardised terms used in the qAlgorithms Wi
 
 **Centroid**:
 
-
-
 **Feature**: 
+
+**Peak**:
+
+**Bin**:
+
+**Component**:
+
+## Processing Steps
+
+**Peak Detection**:
+
+**Binning**:
+
+## Algorithm Specifics
+
+### qPeaks
+
+**Competitors**
+
+**Interpolations**
+
+### qBinning
+
+**Overfull Scan**
+
