@@ -56,3 +56,5 @@ Example:
 This methodology provides a robust framework for testing normality and identifying natural breaks in datasets. The critical order space serves as an objective criterion to split datasets that deviate significantly from normality, aiding in the segmentation of heterogeneous data into homogenous subsets.
 
 This approach is particularly valuable in exploratory data analysis, quality control, and scenarios requiring a statistical validation of distributional assumptions.
+
+[The full simulated data, as well as a copy of this page, are available here.](https://github.com/GeRe87/OS_critVal)
