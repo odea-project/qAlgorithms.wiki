@@ -12,7 +12,7 @@ Currently, our documentation exists as comments in the source code, in a reasona
 # Mathematical reasoning behind algorithm functionality
 This section covers the workings of our algorithms that are not covered by the existing publications.
 
-[Reasoning behind the new critical value used to discern the maximum order space during binning](https://github.com/GeRe87/OS_critVal)
+[Reasoning behind the new critical value used to discern the maximum order space during binning](https://github.com/odea-project/qAlgorithms/wiki/Method-for-Determination-of-the-Critical-Order-Space)
 
 [Explanation of how the mathematical moments of a peak can be determined for the qAlgorithms peak model](https://github.com/odea-project/qAlgorithms/wiki/Expected-Value-of-a-Piecewise-Peak)
 
