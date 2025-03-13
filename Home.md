@@ -5,7 +5,9 @@
 [Short explanations regarding practical concerns when working with qAlgorithms](https://github.com/odea-project/qAlgorithms/wiki/Questions-regarding-the-use-of-qAlgorithms)
 
 # Documentation
-Currently, our documentation exists as comments in the source code, in a reasonable amount of cases. 
+Currently, our code documentation exists as comments in the source code, in a reasonable amount of cases. 
+
+[Definitions of the terms we use in the source code and other documents](https://github.com/odea-project/qAlgorithms/wiki/Definitions)
 
 [Explanation of the column names found in the qAlgorithms output files](https://github.com/odea-project/qAlgorithms/wiki/Result-File-Guide)
 
